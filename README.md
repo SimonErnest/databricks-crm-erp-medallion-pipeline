@@ -10,12 +10,14 @@ GitHub renders the Mermaid diagram below automatically to illustrate how raw sou
 
 ```mermaid
 flowchart LR
-    subgraph Bronze ["1. Bronze Layer (Raw Ingestion)"]
-        B1[("crm_accounts\n(Duplicates & Informal Names)")]
-        B2[("crm_opportunities\n(Deals & Marketing Spend)")]
-        B3[("erp_customers\n(Legal Entity Names)")]
-        B4[("erp_invoices\n(Revenue, COGS, Open AR)")]
-        ``` 
+    A1[(CRM System)] --> B[workspace.bronze<br/>Raw Ingestion]
+    A2[(ERP System)] --> B
+    B --> C[workspace.silver<br/>Cleaned & Deduplicated]
+    C --> D[workspace.gold<br/>Star Schema / Aggregations]
+    D --> E[workspace.gold.executive_kpi_metrics<br/>Unity Catalog Metric View]
+    E --> F[Databricks AI/BI Dashboard]
+    E --> G[Databricks Genie Space]
+```
     end
 
     subgraph Silver ["2. Silver Layer (Star Schema)"]
