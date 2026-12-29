@@ -14,8 +14,8 @@ flowchart LR
         B1[("crm_accounts\n(Duplicates & Informal Names)")]
         B2[("crm_opportunities\n(Deals & Marketing Spend)")]
         B3[("erp_customers\n(Legal Entity Names)")]
-        B4[("erp_invoices\n(Revenue, COGS, Open AR)")
-       ``` ]
+        B4[("erp_invoices\n(Revenue, COGS, Open AR)")]
+        ``` 
     end
 
     subgraph Silver ["2. Silver Layer (Star Schema)"]
