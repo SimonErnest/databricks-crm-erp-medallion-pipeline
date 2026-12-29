@@ -12,6 +12,7 @@ An end-to-end data engineering and analytics project built in **Databricks SQL**
 
 GitHub renders the Mermaid diagram below automatically to illustrate how raw source tables flow through deduplication, entity resolution, grain-aligned aggregation, and governed BI consumption:
 
+---mermaid
 
 flowchart LR
     A1[(CRM System)] --> B[workspace.bronze<br/>Raw Ingestion]
