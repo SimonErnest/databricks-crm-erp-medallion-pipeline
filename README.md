@@ -18,7 +18,6 @@ flowchart LR
     E --> F[Databricks AI/BI Dashboard]
     E --> G[Databricks Genie Space]
 ```
-    end
 
     subgraph Silver ["2. Silver Layer (Star Schema)"]
         S1[("dim_customer\n(ROW_NUMBER Dedup +\nTiered Entity Resolution)")]
