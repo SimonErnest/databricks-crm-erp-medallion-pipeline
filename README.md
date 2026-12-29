@@ -1,3 +1,4 @@
+<img width="1639" height="807" alt="Executive KPI Overview 2026-12-29" src="https://github.com/user-attachments/assets/a2f3efad-be2b-4bb8-b87d-c9358ac4ff54" />
 # End-to-End CRM & ERP Analytics Pipeline in Databricks
 
 An end-to-end data engineering and analytics project built in **Databricks SQL** using the **Medallion Architecture** (`Bronze → Silver → Gold → BI/Genie`). This pipeline unifies fragmented front-office **CRM** data (leads, deals, marketing spend) with back-office **ERP** data (invoices, COGS, open accounts receivable) into a single governed semantic layer.
