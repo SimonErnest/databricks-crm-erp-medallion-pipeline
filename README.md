@@ -1,5 +1,8 @@
-<img width="1639" height="807" alt="Executive KPI Overview 2026-12-29" src="https://github.com/user-attachments/assets/a2f3efad-be2b-4bb8-b87d-c9358ac4ff54" />
+
+
 # End-to-End CRM & ERP Analytics Pipeline in Databricks
+
+<img width="1639" height="807" alt="Executive KPI Overview 2026-12-29" src="https://github.com/user-attachments/assets/a2f3efad-be2b-4bb8-b87d-c9358ac4ff54" />
 
 An end-to-end data engineering and analytics project built in **Databricks SQL** using the **Medallion Architecture** (`Bronze → Silver → Gold → BI/Genie`). This pipeline unifies fragmented front-office **CRM** data (leads, deals, marketing spend) with back-office **ERP** data (invoices, COGS, open accounts receivable) into a single governed semantic layer.
 
@@ -9,7 +12,7 @@ An end-to-end data engineering and analytics project built in **Databricks SQL**
 
 GitHub renders the Mermaid diagram below automatically to illustrate how raw source tables flow through deduplication, entity resolution, grain-aligned aggregation, and governed BI consumption:
 
-```mermaid
+
 flowchart LR
     A1[(CRM System)] --> B[workspace.bronze<br/>Raw Ingestion]
     A2[(ERP System)] --> B
