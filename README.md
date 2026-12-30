@@ -65,3 +65,12 @@ databricks-crm-erp-medallion-pipeline/
     ├── aibi_dashboard.png                 # Screenshot of published Databricks AI/BI Dashboard
     └── genie_space_demo.png               # Screenshot of Genie natural-language Q&A + generated SQL
 
+---
+
+## 🤖 Self-Service Analytics with Databricks Genie
+
+To enable ad-hoc executive Q&A without metric drift, a **Databricks Genie Space** is connected directly to the governed **Unity Catalog Metric View** (`workspace.gold.executive_kpi_metrics`). Business users can ask natural-language questions (such as *"Compare total revenue, COGS, and gross profit across each month as a grouped bar chart"*) and receive verified SQL queries and charts automatically.
+
+> <img width="1045" height="769" alt="GP011" src="https://github.com/user-attachments/assets/3ac8da00-8fe6-4317-b6d2-2b5f8ed1a833" />
+<img width="1020" height="780" alt="GP012" src="https://github.com/user-attachments/assets/88e05ee3-e0bc-4b93-bb08-66eab9d928cd" />
+
