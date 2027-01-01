@@ -8,7 +8,6 @@ An end-to-end data engineering and analytics project built in **Databricks SQL**
 
 ---
 
-## Architecture Overview
 
 ## Architecture Overview
 
